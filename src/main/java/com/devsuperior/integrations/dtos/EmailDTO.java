@@ -22,4 +22,32 @@ public class EmailDTO {
         this.body = body;
         this.contentType = contentType;
     }
+
+    public String getFromEmail() {
+        return fromEmail;
+    }
+
+    public String getFromName() {
+        return fromName;
+    }
+
+    public String getReplyTo() {
+        return replyTo;
+    }
+
+    public String getTo() {
+        return to;
+    }
+
+    public String getSubject() {
+        return subject;
+    }
+
+    public String getBody() {
+        return body;
+    }
+
+    public String getContentType() {
+        return contentType;
+    }
 }
